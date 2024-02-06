@@ -68,16 +68,16 @@ Soubor `template.php` obsahuje HTML strukturu (kostru) motivu. Pomocí PHP znač
 
 | Název | Význam |
 |-------|:------:|
-| Obsah hlavičky (`<head>`) | `<?php \_templateHead() ?>` | 
-| Obsah aktuální stránky. | `<?php \_templateContent() ?>` |
-| Boxy | `<?php \_templateBoxes(1) ?>`<br>Místo čísla 1 můžete dosadit číslo jiného sloupce, ze kterého se mají zobrazit boxy (pokud tvoříte vícesloupcový motiv). |
-| Uživatelské menu | `<?php \_templateUserMenu() ?>` |
-| Titulek stránek | `<?php echo \_title ?>` |
-| Popis stránek | `<?php echo \_description ?>` |
-| Titulek aktuální stránky | `<?php \_templateTitle() ?>` |
-| Odkazy na web systému a administraci. | `<?php \_templateLinks() ?>` |
-| Samotné menu | `<?php echo \_templateMenu(0,10) ?>`<br>Parametry funkce 0,10 určují limit zobrazovaných pořadových čísel (od, do). Pokud tyto parametry neuvedete, budou se zobrazovat všechny položky. |
-| Název motivu | `<?php echo \_template ?>` |
+| Obsah hlavičky (`<head>`) | `<?php _templateHead() ?>` | 
+| Obsah aktuální stránky. | `<?php _templateContent() ?>` |
+| Boxy | `<?php _templateBoxes(1) ?>`<br>Místo čísla 1 můžete dosadit číslo jiného sloupce, ze kterého se mají zobrazit boxy (pokud tvoříte vícesloupcový motiv). |
+| Uživatelské menu | `<?php _templateUserMenu() ?>` |
+| Titulek stránek | `<?php echo _title ?>` |
+| Popis stránek | `<?php echo _description ?>` |
+| Titulek aktuální stránky | `<?php _templateTitle() ?>` |
+| Odkazy na web systému a administraci. | `<?php _templateLinks() ?>` |
+| Samotné menu | `<?php echo _templateMenu(0,10) ?>`<br>Parametry funkce 0,10 určují limit zobrazovaných pořadových čísel (od, do). Pokud tyto parametry neuvedete, budou se zobrazovat všechny položky. |
+| Název motivu | `<?php echo _template ?>` |
 
 
 ## CSS styly
